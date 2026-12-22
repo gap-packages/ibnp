@@ -107,7 +107,7 @@ gap> CommutativeDivision := "Pommaret";
 These three divisions are defined for a set of monomials,
 but we shall define a <C>DivisionRecord</C> below for a set of polynomials. 
 The first step is therefore to select the leading monomials from this set,
-and that will bepend of the <E>ordering</E> chosen.
+and that will depend on the <E>ordering</E> chosen.
 We shall be using the orderings provided by the main &GAP; library
 as described in <Ref Sect="sec-orderings"/>.
 <P/>
@@ -128,7 +128,7 @@ gap> ord := MonomialLexOrdering( [x,y,z] );;
 Let <M>\mathbb{R} = \mathbb{F}[a_1,\ldots,a_n]</M>
 with <M>a_1 > a_2 > \ldots > a_n</M>,
 and let <M>w</M> be a polynomial in <M>\mathbb{R}</M> 
-with leading monomoial 
+with leading monomial 
 <M>a_1^{e_1}a_2^{e_2} \ldots a_n^{e_n}</M> where 
 <M>e_i</M> is the <E>first</E> non-zero exponent.
 The Pommaret involutive division <M>\mathbb{P}</M> sets 
@@ -286,7 +286,7 @@ The operation <C>InvolutiveBasis</C>, to be described below,
 produces two further polynomials, <M>w = vb = a^3b-3b^2</M> and <M>vb^2</M>
 which reduces by <M>u</M> to <M>x = a^3b^2 - 9a</M>. 
 Both <M>w</M> and <M>x</M> have multiplicative variables <M>\{a\}</M> 
-and the monomials which they can reduce lie on the two horizantal 
+and the monomials which they can reduce lie on the two horizontal 
 line segments in the right-hand diagram. 
 In this way, all the conventionally reducible monomials 
 are involutively reducible by just one of <M>\{u,v,w,x\}</M>. 
@@ -385,7 +385,7 @@ depending on whether the algebra is commutative or not.
 This function is similar to <C>IPolyReduce</C>, 
 reducing a polynomial <M>p</M> using the current
 overlap record for a basis, and an ordering.
-It's output, however, is a record containing, as well as the reduced
+Its output, however, is a record containing, as well as the reduced
 polynomial <M>r</M>, logging information which shows how the reduction 
 has been obtained:
 <Display>
