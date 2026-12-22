@@ -150,7 +150,7 @@ to be right nonmultiplicative for <M>w_j</M>.
 </Item>
 <Item>
 Suppose a proper <E>prefix</E> of <M>w_i</M> is equal to a proper
-<E>suffix</E> of a (not neccessarily different) <M>w_j</M>,
+<E>suffix</E> of a (not necessarily different) <M>w_j</M>,
 and that <M>w_i</M> is not a proper subword of <M>w_j</M>, or vice versa.
 Then, for some <M>k</M>, we have Prefix(<M>w_i,k</M>) = Suffix(<M>w_j,k</M>).
 Assign the letter in position <M>k+1</M> in <M>w_i</M>
@@ -158,14 +158,14 @@ to be right nonmultiplicative for <M>w_j</M>.
 </Item>
 </List>
 
-Fox example, consider the rewriting system with rules
+For example, consider the rewriting system with rules
 <M>\{ab^2 \to b,~ ba^2 \to a\}</M>,
 so that the leading monomials are <M>\{u=ab^2, v=ba^2\}</M>.
 Neither monomial is a subword of the other,
 so the first rule above does not apply.
 Since Prefix(<M>v,1) = b =</M> Suffix(<M>u,1</M>),
-then <M>v[2]=a</M> is assigned to be right nonmulitplicative for <M>u</M>.
-By symmetry, <M>u[2]=b</M> is assigned to be right nonmulitplicative for
+then <M>v[2]=a</M> is assigned to be right nonmultiplicative for <M>u</M>.
+By symmetry, <M>u[2]=b</M> is assigned to be right nonmultiplicative for
 <M>v</M>.
 The resulting sets are shown in the following table.
 <Table Align="|c|c|c|">
@@ -220,7 +220,7 @@ In the example, <M>a</M> is a prefix of <M>ab</M> and <M>ac</M>
 but is not a proper suffix of any monomial.
 However, <M>bc</M> has prefix <M>b</M>
 which is a suffix of <M>ab</M> and <M>cb</M>,
-so <M>a</M> and <M>c</M> and left nonmultiplicative for <M>bc</M>.
+so <M>a</M> and <M>c</M> are left nonmultiplicative for <M>bc</M>.
 Also <M>cb</M> and <M>c^2</M> have prefix <M>c</M>
 which is a suffix of <M>ac, bc, c^2</M>, so all of <M>a,b,c</M> 
 are left nonmultiplicative for <M>cb</M> and <M>c^2</M>.
@@ -325,7 +325,7 @@ when the algebra is noncommutative.
 This function is similar to <C>IPolyReduceNP</C>, 
 reducing a polynomial <M>p</M> using the current
 overlap record for a basis, and an ordering.
-It's output, however, is a record containing, as well as the reduced
+Its output, however, is a record containing, as well as the reduced
 polynomial <M>r</M>, logging information <M>L</M> which shows how the
 reduction has been obtained:
 <Display>
