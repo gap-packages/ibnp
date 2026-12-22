@@ -108,6 +108,7 @@ Computer Science of Eindhoven University of Technology</organization>
   <year>2007</year>
   <volume>42</volume>
   <pages>1034-1051</pages>
+  <doi>10.1016/j.jsc.2007.07.005</doi>
 </article></entry>
 
 <entry id="onthewalk"><article>
@@ -121,6 +122,7 @@ Computer Science of Eindhoven University of Technology</organization>
   <year>1997</year>
   <volume>187 (1-2)</volume>
   <pages>179-202</pages>
+  <doi>10.1016/S0304-3975(97)00064-9</doi>
 </article></entry>
 
 <entry id="bergman"><article>
@@ -132,6 +134,7 @@ Computer Science of Eindhoven University of Technology</organization>
   <year>1978</year>
   <volume>29 (2)</volume>
   <pages>178-218</pages>
+  <doi>10.1016/0001-8708(78)90010-5</doi>
 </article></entry>
 
 <entry id="buchberger"><inproceedings>
@@ -200,6 +203,7 @@ Computer Science of Eindhoven University of Technology</organization>
   <series> Lecture Notes in Comput. Sci. </series>
   <volume>223</volume>
   <publisher> Springer </publisher>
+  <doi>10.1007/3-540-16776-5_740</doi>
 </inproceedings></entry>
 
 <entry id="yuyu"><article>
